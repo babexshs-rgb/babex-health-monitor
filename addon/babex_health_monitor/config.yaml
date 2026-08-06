@@ -1,31 +1,18 @@
 name: "BABEX Health Monitor"
-
 version: "0.1.1"
-startup: once
-
 slug: "babex_health_monitor"
-
 description: "Monitor de salud para Home Assistant."
-
-url: "https://github.com/gorkamarcos/babex-health-monitor"
-
-startup: services
-
+url: "https://github.com/babexshs-rgb/babex-health-monitor"
+startup: once
 boot: auto
-
 init: false
-
 arch:
   - aarch64
-  - amd64
   - armv7
-
+image: "ghcr.io/babexshs-rgb/{arch}-babex-health-monitor"
 homeassistant_api: true
 hassio_api: true
-
 map:
   - config:rw
-
 options: {}
-
 schema: {}
