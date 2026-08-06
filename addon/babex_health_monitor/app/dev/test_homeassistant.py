@@ -1,9 +1,9 @@
-from integrations.homeassistant_api import HomeAssistantAPI
+﻿from integrations.homeassistant_api import HomeAssistantAPI
 
 
-URL = "http://homeassistant.local:8123"
+URL = "http://localhost:8123"
 
-TOKEN = "PEGA_AQUI_UN_LONG_LIVED_ACCESS_TOKEN"
+TOKEN = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiI2NWYwNDZmMzdmMGU0ODE2OTEyNmI5NDYwN2JjNDVkNiIsImlhdCI6MTc4NjAyOTgxNCwiZXhwIjoyMTAxMzg5ODE0fQ.v5sQ40fTvjmkKDv8e6uRSTYriUdXyDOSFALYK-Sc3zw"
 
 
 api = HomeAssistantAPI(URL, TOKEN)

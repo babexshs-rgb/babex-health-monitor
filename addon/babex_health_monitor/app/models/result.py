@@ -1,4 +1,4 @@
-from dataclasses import dataclass, field
+﻿from dataclasses import dataclass, field
 
 from .severity import Severity
 from .recommendation import Recommendation

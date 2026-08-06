@@ -1,4 +1,4 @@
-from ..models.system_snapshot import SystemSnapshot
+﻿from models.system_snapshot import SystemSnapshot
 
 
 class FakeSnapshot:

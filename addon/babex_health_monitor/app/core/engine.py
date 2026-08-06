@@ -1,4 +1,4 @@
-from core.logger import Logger
+﻿from core.logger import Logger
 
 from collectors.system_snapshot_builder import SystemSnapshotBuilder
 

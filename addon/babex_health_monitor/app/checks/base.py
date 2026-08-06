@@ -1,7 +1,7 @@
-from abc import ABC, abstractmethod
+﻿from abc import ABC, abstractmethod
 
-from ..models.result import CheckResult
-from ..models.severity import Severity
+from models.result import CheckResult
+from models.severity import Severity
 
 class BaseCheck(ABC):
 

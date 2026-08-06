@@ -1,7 +1,7 @@
-import time
+﻿import time
 import psutil
 
-from ..models.system_snapshot import SystemSnapshot
+from models.system_snapshot import SystemSnapshot
 
 
 class SystemSnapshotBuilder:

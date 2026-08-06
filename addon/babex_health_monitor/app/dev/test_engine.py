@@ -1,8 +1,8 @@
-from ..checks.cpu import CpuCheck
-from ..checks.memory import MemoryCheck
-from ..checks.disk import DiskCheck
-from ..checks.temperature import TemperatureCheck
-from ..checks.uptime import UptimeCheck
+﻿from checks.cpu import CpuCheck
+from checks.memory import MemoryCheck
+from checks.disk import DiskCheck
+from checks.temperature import TemperatureCheck
+from checks.uptime import UptimeCheck
 
 from .fake_snapshot import FakeSnapshot
 

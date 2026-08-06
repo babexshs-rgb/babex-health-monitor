@@ -1,18 +1,17 @@
-#!/usr/bin/with-contenv bashio
+#!/bin/bash
 
-bashio::log.info "========================================"
-bashio::log.info "BABEX Health Monitor"
-bashio::log.info "Iniciando complemento..."
-bashio::log.info "========================================"
+echo "========================================"
+echo "BABEX Health Monitor"
+echo "Iniciando complemento..."
+echo "========================================"
 
 python3 /app/main.py
-
 EXIT_CODE=$?
 
 if [ "$EXIT_CODE" -eq 0 ]; then
-    bashio::log.info "Aplicación finalizada correctamente."
+    echo "Aplicación finalizada correctamente."
 else
-    bashio::log.error "La aplicación terminó con el código ${EXIT_CODE}"
+    echo "La aplicación terminó con el código ${EXIT_CODE}" >&2
 fi
 
 exit $EXIT_CODE

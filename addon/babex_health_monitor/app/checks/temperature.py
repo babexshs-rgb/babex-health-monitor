@@ -1,5 +1,5 @@
-from .base import BaseCheck
-from ..models.recommendation import Recommendation
+﻿from .base import BaseCheck
+from models.recommendation import Recommendation
 
 
 class TemperatureCheck(BaseCheck):

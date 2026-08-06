@@ -1,4 +1,4 @@
-class HealthScore:
+﻿class HealthScore:
 
     @staticmethod
     def calculate(results):

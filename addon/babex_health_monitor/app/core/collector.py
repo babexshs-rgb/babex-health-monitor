@@ -1,4 +1,4 @@
-import platform
+﻿import platform
 import socket
 from datetime import datetime
 

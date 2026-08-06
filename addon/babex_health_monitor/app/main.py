@@ -1,4 +1,4 @@
-from core.configuration import APP_NAME, VERSION
+﻿from core.configuration import APP_NAME, VERSION
 from core.logger import Logger
 from core.engine import Engine
 from reports.console_report import ConsoleReport

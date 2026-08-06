@@ -1,4 +1,4 @@
-"""
+﻿"""
 Configuración global de BABEX Health Monitor
 """
 
