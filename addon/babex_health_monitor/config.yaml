@@ -1,6 +1,7 @@
 name: "BABEX Health Monitor"
 
-version: "0.1.0"
+version: "0.1.1"
+startup: once
 
 slug: "babex_health_monitor"
 
