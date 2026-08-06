@@ -23,3 +23,21 @@ class HomeAssistantAPI:
         response.raise_for_status()
 
         return response.json()
+
+    def set_state(self, entity_id, state, attributes=None):
+
+        payload = {
+            "state": state,
+            "attributes": attributes or {}
+        }
+
+        response = requests.post(
+            f"{self.url}/api/states/{entity_id}",
+            headers=self.headers,
+            json=payload,
+            timeout=10
+        )
+
+        response.raise_for_status()
+
+        return response.json()
